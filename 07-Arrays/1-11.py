@@ -31,10 +31,8 @@ while i < mesaurements:
 # prints out month report
 print('TEMPERATURE REPORT')
 print('Month: March')
-Number of measurements:
-Average temperature in the month:
-Minimum temperature:
-Maximum temperature:
-Number of days with negative temperature:
-
-dokonczyc
+print('Number of measurements: ',mesaurements)
+print('Average temperature in the month: ',avg_temp)
+print('Minimum temperature: ',min_temp)
+print('Maximum temperature: ',max_temp)
+print('Number of days with negative temperature: ',negative_temp)
