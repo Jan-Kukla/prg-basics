@@ -5,8 +5,7 @@ print("Names:",end=" ")
 for i in range(len(arr)):
     print(arr[i],end=" ")
     if dlugosc < len(arr[i]):
-        dlugosc = arr[i]
+        dlugosc = len(arr[i])
         ktore = i
+print()
 print("Longest name: ",arr[ktore])
-
-poprawic
