@@ -14,9 +14,9 @@ is served first.
 people = queue.Queue()
 
 # adds items to the end of the queue
-people.put('Michael')    
-people.put('Charlotte')  
-people.put('Olivia')     
+people.put('Michael')
+people.put('Charlotte')
+people.put('Olivia')
 
 ## prints number of elements of the queue
 print('Number of queue elements:', people.qsize())
